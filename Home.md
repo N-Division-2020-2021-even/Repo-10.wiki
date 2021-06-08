@@ -3,7 +3,7 @@
 ## Team Members:
 |  Name  |  Roll Number | USN Number |
 |--------|--------------|------------|
-| Sagar  | 1449         |01fe20bec231|
-| guru Prasad | 1450         |01fe20bec232|
-| Akash | 1410      |o1fe20bcs182|
-| Ritesh  | 1460      |01fe20bec160|
+| Sagar  | 1439         |01fe20bec163|
+| Guruprasad Kamat | 1442         |01fe20bec167|
+| Akash Upase | 1432     |o1fe20bec156|
+| Ritesh Bagewadi | 1430     |01fe20bcs049|
