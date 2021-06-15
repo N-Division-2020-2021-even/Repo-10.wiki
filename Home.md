@@ -1,3 +1,4 @@
 ## Index
 
-| Sl.No. | Title |
+| Serial No. | Title |
+| 1 | Team Information |
