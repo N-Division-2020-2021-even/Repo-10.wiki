@@ -1,9 +1,11 @@
 ## Index
 
-##  Team Members:
-|  Name  |  Roll Number | 
+
+|  Serial No.  |  Title | 
 |--------|--------------|
-| Sagar  | 1439 |        
-| Guruprasad Kamat | 1442|       
-| Akash Upase | 1432|     
-| Ritesh Bagewadi | 1430|    
+| 1  | Team Information |        
+| 2 | Gathering Pertinent Information|       
+| 3 | Problem Defination|     
+| 4 | Concept Generation|
+| 5 | Conceptual Selection |
+| 6 | Product Architecture |    
