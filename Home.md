@@ -1,2 +1,2 @@
-|Sl.No|Title|
-|1|Team Information|
+| Sl.No | Title |
+| 1 | Team Information |
