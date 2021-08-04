@@ -2,14 +2,14 @@
 
 
 |  Serial No.  |  Title | 
-|--------|--------------|
-| 1  | Team Information |        
-| 2 | Gathering Pertinent Information|       
-| 3 | Problem Definition|     
-| 4 | Concept Generation|
-| 5 | Conceptual Selection |
-| 6 | Product Architecture |    
-| 7 | Virtual implementation | 
-| 8 | Circuit Diagrams| 
-| 9 | Servo and battery sizing | 
-| 10 | Bill of Materials | 
+|--------|--------------|     
+| 0 | Gathering Pertinent Information|       
+| 1 | Problem Definition|     
+| 2 | Concept Generation and Product architecture|
+| 3 | Conceptual evaluation and Selected concept | 
+| 4 | Virtual implementation | 
+| 5 | Circuit Diagrams| 
+| 6 | Flowchart of entire system | 
+| 7 | Bill of Materials | 
+| 8 | Motor sizing and battery sizing of entire system | 
+| 9 | 3D model Zip file | 
